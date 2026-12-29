@@ -8,3 +8,4 @@ This is my first practical exercise on Git and GitHub.
 - Understand repositories.
 - Learn how to track changes.
 - Practice using GitHub.
+This is my first GitHub project.
